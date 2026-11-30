@@ -125,8 +125,8 @@
         <span class="venue"><span class="lbl">会場</span><span class="vname">耶馬溪ふるさと村旬菜館駐車場<span style="display:inline-block">（大分県中津市耶馬溪町）</span></span></span>
       </p>
     </div>
-    <div class="badges"><span class="badge-free">入場無料</span><a class="badge-lottery" href="#presale" aria-label="ハズレなし 鷽替抽選券 予約受付中 1枚1,000円"><span class="l1">ハズレなし！</span><span class="l2">鷽替抽選券</span><span class="l3">予約受付中</span><span class="l4">1枚<b>1,000</b>円</span></a></div>
-    <div class="hero-presale"><a class="btn-presale-l" href="#presale"><span class="nw">抽選券を</span><span class="nw">事前に予約する ▶</span></a></div>
+    <!-- 2026-12-01 終了に合わせて「鷽替抽選券 予約受付中」のバッジと「抽選券を事前に予約する」ボタンを外した -->
+    <div class="badges"><span class="badge-free">入場無料</span></div>
     <p class="kouen">後援：中津市／中津耶馬溪観光協会／大分合同新聞</p>
   </div>
 
@@ -339,17 +339,10 @@
     <a href="https://yabakei-event.jp/">耶馬溪イベント トップ</a>
   </nav>
   <p>&copy; 2026 耶馬溪観光秋まつり企画運営委員会</p>
-  <!-- 関係者用：QRを読めず Googleフォームも開けない会場のアンケート用iPadから、軽い入力ページ survey/ を開くリンク（2026-11-28 戸高さん指示・目立たせない） -->
-  <p style="margin:14px 0 0;font-size:11px"><a href="survey/" style="color:rgba(255,255,255,.45);text-decoration:underline">アンケート（会場iPad用）</a></p>
+  <!-- 2026-12-01 終了に合わせて、会場iPad用アンケート（survey/）へのリンクを外した。survey/ のページ自体は残してある -->
 </footer>
 
-<a class="fab hide" id="fab" href="#presale">鷽替抽選券を予約する</a>
-<script>
-(function(){var f=document.getElementById('fab'),h=document.querySelector('.hero'),p=document.getElementById('presale'),vh=true,vp=false;
-function u(){f.classList.toggle('hide',vh||vp)}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.target===h)vh=e.isIntersecting;else vp=e.isIntersecting});u()});
-io.observe(h);io.observe(p)})();
-</script>
+<!-- 2026-12-01 終了に合わせて、画面の下に浮かぶ「鷽替抽選券を予約する」ボタンとその表示切り替えの処理を外した -->
 <script>
 (function(){var b=document.getElementById('menu-btn'),p=document.getElementById('menu-panel');
 function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');p.hidden=!o;b.classList.toggle('open',o)}
